@@ -1,0 +1,12 @@
+# datasets
+dataset/
+Датасет/
+*/archive*.zip
+*.zip
+
+# python
+__pycache__/
+*.pyc
+
+# ide
+.idea/
