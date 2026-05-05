@@ -9,10 +9,10 @@ from ddgs import DDGS
 
 
 def download_single_image(i: int, result: dict, save_dir: Path, existing_hashes: list) -> tuple:
-    """
-    Скачивает изображение с проверкой на визуальные дубликаты
-    Returns: (success: bool, image_hash: str or None)
-    """
+
+    # Скачивает изображение с проверкой на визуальные дубликаты
+    # Returns: (success: bool, image_hash: str or None)
+
     try:
         img_url = result.get("image")
         if not img_url or not img_url.startswith("http"):
@@ -80,7 +80,7 @@ def download_single_image(i: int, result: dict, save_dir: Path, existing_hashes:
 
 
 def create_query_variations(base_query: str, attempt: int) -> list:
-    """Создаёт несколько вариаций запроса для разнообразия"""
+    # Создаёт несколько вариаций запроса для разнообразия
 
     # Базовые модификаторы
     modifiers = [
@@ -117,9 +117,9 @@ def create_query_variations(base_query: str, attempt: int) -> list:
 
 
 def download_images_ddgs(query: str, save_dir: Path, target_count: int, max_workers: int = 8):
-    """
-    Скачивает target_count изображений через DuckDuckGo
-    """
+
+    # Скачивает target_count изображений через DuckDuckGo
+
     save_dir.mkdir(parents=True, exist_ok=True)
 
     # Считаем существующие файлы
