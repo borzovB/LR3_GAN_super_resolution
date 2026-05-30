@@ -1,0 +1,9 @@
+results/ 
+models/ 
+image/ 
+dataset/ 
+dataset_old/ 
+dataset_new/ 
+.venv/ 
+.idea/ 
+__pycache__/ 
